@@ -1,0 +1,1 @@
+/* Trigonometría: las fórmulas se representan mediante delimitadores LaTeX. */
